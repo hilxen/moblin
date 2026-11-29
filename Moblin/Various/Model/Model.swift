@@ -1352,7 +1352,7 @@ final class Model: NSObject, ObservableObject {
         goPro.rtmpUrlSelection = database.goPro.selectedRtmpUrl
         replay.speed = database.replay.speed
         gForceManager = GForceManager(motionManager: motionManager)
-        headingManager = HeadingManager(motionManager: motionManager)
+        headingManager = HeadingManager()
         startTextVariableManagers()
         chatBotCustomCommandsTextChanged()
         macrosTextFormatChanged()
